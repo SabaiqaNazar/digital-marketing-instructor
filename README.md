@@ -36,6 +36,24 @@ I teach practical, job-ready digital marketing courses to students, freelancers 
 - Affiliate networks: Awin, Rakuten, CJ, Impact, Amazon Associates
 - Website monetization and ad network approvals
 
+### YouTube Automation Course (3 months)
+- Faceless YouTube channel setup and niche research
+- Video ideas, scripting and AI tools for content
+- Thumbnails, titles and YouTube SEO
+- Channel growth, analytics and monetization
+
+### Software Quality Assurance (SQA) Course
+- SQA basics and the software testing life cycle
+- Writing test cases and bug reports
+- Manual, functional and regression testing
+- Introduction to automation and API testing
+
+### UI/UX Design Course (beginner to advanced)
+- UI/UX fundamentals, user research and user flows
+- Wireframes and prototypes in Figma
+- Typography, colour, layout and design systems
+- Real app and website design projects
+
 ## How I teach
 
 1. **Lecture slides** for every class, from beginner to advanced level
